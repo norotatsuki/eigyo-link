@@ -1,1 +1,1 @@
-https://scheme-trainers-installation-dare.trycloudflare.com
+https://api.trycloudflare.com
