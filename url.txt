@@ -1,1 +1,1 @@
-https://efforts-bull-automatically-provinces.trycloudflare.com
+https://api.trycloudflare.com
