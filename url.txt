@@ -1,1 +1,1 @@
-https://fellow-kate-magnificent-affair.trycloudflare.com
+https://api.trycloudflare.com
