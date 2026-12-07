@@ -1,1 +1,1 @@
-https://diet-subtle-personality-comfort.trycloudflare.com
+https://api.trycloudflare.com
