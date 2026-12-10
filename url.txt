@@ -1,1 +1,1 @@
-https://ciao-stuff-relax-ivory.trycloudflare.com
+https://api.trycloudflare.com
