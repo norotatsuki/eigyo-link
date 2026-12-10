@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://only-debut-submission-cookbook.trycloudflare.com
