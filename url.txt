@@ -1,1 +1,1 @@
-https://born-republican-athletics-sized.trycloudflare.com
+https://api.trycloudflare.com
