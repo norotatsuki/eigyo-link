@@ -1,1 +1,1 @@
-https://legends-voters-crew-rejected.trycloudflare.com
+https://api.trycloudflare.com
