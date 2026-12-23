@@ -1,1 +1,1 @@
-https://expect-split-subsequently-carriers.trycloudflare.com
+https://api.trycloudflare.com
