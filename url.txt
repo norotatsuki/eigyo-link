@@ -1,1 +1,1 @@
-https://swap-paintings-llc-approaches.trycloudflare.com
+https://api.trycloudflare.com
