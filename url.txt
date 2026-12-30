@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://indexed-inbox-from-removing.trycloudflare.com
