@@ -1,1 +1,1 @@
-https://bargain-utilities-scholarship-temperatures.trycloudflare.com
+https://api.trycloudflare.com
