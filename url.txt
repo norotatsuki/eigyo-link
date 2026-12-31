@@ -1,1 +1,1 @@
-https://saving-name-soup-cycle.trycloudflare.com
+https://api.trycloudflare.com
