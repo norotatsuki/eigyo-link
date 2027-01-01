@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://adventures-blog-submission-affected.trycloudflare.com
