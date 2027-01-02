@@ -1,1 +1,1 @@
-https://asus-campbell-shortcuts-entering.trycloudflare.com
+https://api.trycloudflare.com
